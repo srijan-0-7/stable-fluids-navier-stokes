@@ -88,7 +88,8 @@ The simulation solves the incompressible Navier–Stokes equations
 | V | Toggle velocity vectors |
 | Space | Pause simulation |
 | C | Clear simulation |
-| U | Toggle vorticity confinement | Default: ON
+| U | Toggle vorticity confinement |
+
 ---
 
 ## Installation

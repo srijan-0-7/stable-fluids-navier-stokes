@@ -2,14 +2,13 @@ import numpy as np
 import pygame
 
 # ---------------- Simulation parameters ----------------
-N      = 192          # grid resolution (N x N cells)
+N      = 96           # grid resolution (N x N cells)
 SCALE  = 6           # pixels per cell
-DT     = 0.001        # time step
+DT     = 0.1          # time step
 DIFF   = 0.00005     # dye diffusion rate
 VISC   = 0.00005     # kinematic viscosity
 ITERS  = 20          # Jacobi solver iterations
-VORT_EPS = 150.0     # vorticity confinement strength (0 disables)
-                     # Do note, changing N and DT will need a change in VORT_EPS aswell. use VORT_EPS = 50.0 if taking N = 96 and DT = 0.01
+VORT_EPS = 3.0       # 2-5 works well at N = 96 and DT = 0.1; 0 disables
 SIZE = N + 2         # grid + boundary cells
 
 # Fields: velocity (u, v) and dye density
